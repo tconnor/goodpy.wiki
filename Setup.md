@@ -1,0 +1,1 @@
+GoodPy is currently in development, and is not yet ready to be used. However, if you are interested in testing it out in its current format, just pull the repository and run mainline.py in the directory of your observations. As long as mainline can import the other python modules in this repository, it should work.
